@@ -1,6 +1,6 @@
 cask "speeddock" do
-  version "0.2.0"
-  sha256 "3ceb3a1c5a73a0a74e20b171d3bf1b824912d7966e354b93d481b2d4aa110676"
+  version "0.2.1"
+  sha256 "e5433de9f8ec3d0dd5fdf157afed0db3f7f35f219a264941331f2669e822f61a"
 
   url "https://github.com/Wout-VDWG/SpeedDock/releases/download/v#{version}/SpeedDock-#{version}.zip"
   name "SpeedDock"
